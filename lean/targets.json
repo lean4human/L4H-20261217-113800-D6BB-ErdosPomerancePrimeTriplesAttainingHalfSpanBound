@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-113800-D6BB-ErdosPomerancePrimeTriplesAttainingHalfSpanBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "32defc93cd9034879602d7faf8d0a953d5c6ed2e1f47ef1e5fd7f222de8a871b",
+      "source": {
+        "revision": "e3f38b8966d11ff65e1a9041e9183e0b460d66c3",
+        "path": "README.md",
+        "sha256": "fc8451ac1606da419df3c372311a678dd136d3705ce0c06687188b25022d1990",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 6 (Other Problems), printed p. 160 (PDF p. 14), the closing question “Does equality hold infinitely often?” in the paragraph beginning “Given a particular set of integers”.",
+        "prior_credit": "Paul Erdős and Carl Pomerance posed the equality question and proved the preceding upper bound in their 1980 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For distinct odd primes $p<q<r$, let $\\ell(p,q,r)$ be the minimum of $\\max(a,b,c)-\\min(a,b,c)$ over pairwise distinct positive integers $a,b,c$ with $pq\\mid a$, $pr\\mid b$, and $qr\\mid c$. Are there infinitely many ordered triples $(p,q,r)$ of distinct odd primes with $p<q<r$ for which $2\\ell(p,q,r)=(r-p)q$?",
+          "title": "Is the half-span bound attained for infinitely many prime triples?",
+          "value": "The formal statement fixes the minimum span and asks whether the bound is attained by infinitely many increasing triples of odd primes."
+        },
+        "zh": {
+          "statement": "设 $p<q<r$ 为互异奇素数，令 $\\ell(p,q,r)$ 为两两互异的正整数 $a,b,c$ 在满足 $pq\\mid a$、$pr\\mid b$ 和 $qr\\mid c$ 时，$\\max(a,b,c)-\\min(a,b,c)$ 的最小值。是否有无穷多个满足 $p<q<r$ 的互异奇素数有序三元组 $(p,q,r)$，使得 $2\\ell(p,q,r)=(r-p)q$？",
+          "title": "是否有无穷多组素数三元组达到半跨度上界",
+          "value": "形式化命题明确了最小跨度的定义，并询问达到上界的递增奇素数三元组是否有无穷多组。"
+        }
+      }
+    }
+  }
 }
